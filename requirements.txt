@@ -1,0 +1,13 @@
+websockets>=12.0
+cryptography>=42.0.0
+opencv-python>=4.8.0
+pycryptodome>=3.19.0
+rich>=13.7.0
+pyaudio>=0.2.13
+pywin32>=306
+netifaces>=0.11.0
+argparse>=1.4.0
+colorama~=0.4.6
+numpy~=2.2.3
+pypiwin32~=223
+pyinstaller~=6.12.0
